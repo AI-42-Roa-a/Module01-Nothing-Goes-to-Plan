@@ -1,0 +1,33 @@
+MISTAKE 1
+- What the AI says:
+The AI says that the Young Traveller Grant is available to all private-sector employees under 35.
+
+- What the portal says (section §2):
+The grant is for young people under 30 who are in an apprenticeship or vocational training. Applicants must be enrolled in a training centre or have an ongoing apprenticeship contract, and they must rent a home near the place of training or the host company.
+
+- How I found out:
+I checked section §2 of the Official Benefits Portal and noticed that the AI got some important details wrong. It says that the grant is for all private-sector employees under 35, but the portal says that it is only for people under 30 who are doing an apprenticeship or vocational training. They also need to be enrolled in a training centre or have an apprenticeship contract and rent a home near their training place or host company. So, the AI did not explain the age limit and eligibility requirements correctly.
+
+------------------------------------------
+
+MISTAKE 2
+- What the AI says:
+The AI says that families with two dependent children can claim the Large Family Bonus.
+
+- What the portal says (section §3):
+The family must have at least 3 dependent children, with the youngest born less than 2 years ago or expected. The move must take place between the 4th month of pregnancy and the youngest child's 2nd birthday. The application must be made within 6 months of the move, and income conditions apply.
+
+- How I found out:
+I checked section §3 of the Official Benefits Portal and found that the AI made a mistake about the number of children required. It says that families with two dependent children can get the bonus, but the portal clearly states that families must have at least three dependent children, and the youngest child must be under 2 years old or expected. The portal also mentions that there are income conditions and that the application must be made within 6 months of the move. So, the AI gave incorrect information about who can receive this benefit.
+
+------------------------------------------
+
+MISTAKE 3
+- What the AI says:
+The AI says that families moving for work can claim a "Family Mobility" tax credit equal to 25% of moving costs, up to €2,000, by declaring the costs in box 7MF.
+
+- What the portal says (section §5 and the portal's closing statement):
+Section §5 describes a moving costs deduction for employees whose place of work changes. They can choose actual expenses instead of the standard 10% allowance and must keep their receipts. Section §5 does not describe a 25% tax credit, a €2,000 cap, or box 7MF. The portal's closing statement says: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+
+- How I found out:
+I compared the AI's answer with section §5 of the Official Benefits Portal and noticed that the AI mentioned a tax credit that is not listed there. The portal only explains that employees who move because of a change in their workplace can deduct their actual moving expenses instead of the standard 10% allowance. They also need to keep their receipts. I couldn't find anything in the portal about a 25% tax credit, the €2,000 limit or box 7MF. This means the AI included information that is not supported by the official portal.
