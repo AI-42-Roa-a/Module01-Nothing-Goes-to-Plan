@@ -29,43 +29,15 @@ The proposed advertising budget has been reduced from €15,000 to
 2. ACTIONS
 ----------
 
-ACTION 1
-What:     Produce the matt brass prototypes for the photo shoot.
-Who:      Thomas
-By when:  In nine days
-
-ACTION 2
-What:     Confirm the new photo shoot date with the photographer.
-Who:      Meeting chair (Speaker 1)
-By when:  Not specified
-
-ACTION 3
-What:     Write and send the photo shoot brief.
-Who:      Sofia
-By when:  Within one week
-
-ACTION 4
-What:     Redo the advertising budget breakdown for the €12,000 budget
-          and send it to Marek.
-Who:      Leo
-By when:  In four days
-
-ACTION 5
-What:     Meet the finance department to request approval for the
-          €12,000 advertising budget.
-Who:      Marek
-By when:  In eight days
-
-ACTION 6
-What:     Send the list of interior design influencers with a cost estimate.
-Who:      Leo
-By when:  In eight days
-
-ACTION 7
-What:     Prepare and write the meeting minutes.
-Who:      Meeting chair (Speaker 1)
-By when:  Tonight
-
+| What                                                                    | Who                       | By when         |
+|-------------------------------------------------------------------------|---------------------------|-----------------|
+| Produce the matt brass prototypes for the photo shoot.                  | Thomas                    | In nine days    |
+| Confirm the new photo shoot date with the photographer.                 | Meeting chair (Speaker 1) | Not specified   |
+| Write and send the photo shoot brief.                                   | Sofia                     | Within one week |
+| Redo the advertising budget breakdown for €12,000 and send it to Marek. | Leo                       | In four days    |
+| Meet the finance department to request approval for the €12,000 budget.| Marek                     | In eight days   |
+| Send the list of interior design influencers with a cost estimate.     | Leo                       | In eight days   |
+| Prepare and write the meeting minutes.                                  | Meeting chair (Speaker 1) | Tonight         |
 
 3. OPEN ISSUES
 --------------
