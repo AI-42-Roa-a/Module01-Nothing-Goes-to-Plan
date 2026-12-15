@@ -1,50 +1,13 @@
-ACTIONS:
+ACTIONS
 
-1. ACTION: Prepare the new matt brass renders for the 3 AUBE lamps and send them to the client.
-   OWNER: Sofia Reyes
-   DEADLINE: Within 5 days of email 13.
-   
-======================================================================
-
-2. ACTION: Make the 3 prototypes with the matt brass finish.
-   OWNER: Thomas Petit
-   DEADLINE: Within 10 days of email 15.
-
-======================================================================
-
-3. ACTION: Talk to Helena and confirm whether she wants 1,500 lamps for launch and 300 more delivered one week later. Explain that 2,000 lamps cannot be ready for launch.
-   OWNER: Project Manager
-   DEADLINE: As soon as possible.
-======================================================================
-
-4. ACTION: Arrange a call with Helena to discuss her concerns and explain the current project situation.
-   OWNER: Project Manager
-   DEADLINE: Within the next few days.
-
-======================================================================
-
-5. ACTION: Confirm the exact number of glass globes needed for the first delivery so Aiko can secure the transport booking.
-   OWNER: Project Manager
-   DEADLINE: Within 6 days of email 11.
-======================================================================
-
-6. ACTION: Book the transport for the glass globes once the final quantity is confirmed.
-   OWNER: Aiko Nguyen
-   DEADLINE: Within 6 days of email 11.
-
-======================================================================
-
-7. ACTION: Update the AUBE packaging with the client's new logo and follow the new brand guidelines.
-   OWNER: Sofia Reyes
-   DEADLINE: Before printing; exact deadline needs to be confirmed.
-
-======================================================================
-
-8. ACTION: Confirm the packaging deadline and approval process, then give Sofia the information she needs to update the packaging files.
-   OWNER: Project Manager
-   DEADLINE: As soon as possible.
-======================================================================
-
-9. ACTION: Prepare a short project update for Marek, including the current progress, possible problems and suggested next steps.
-   OWNER: Project Manager
-   DEADLINE: Before the management meeting in 3 days at 9:00 am.
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Prepare the new matt brass renders for the 3 AUBE lamps and send them to the client. | Sofia Reyes | Within 5 days of email 13 |
+| Make the 3 prototypes with the matt brass finish. | Thomas Petit | Within 10 days of email 15 |
+| Talk to Helena and confirm whether she wants 1,500 lamps for launch and 300 more delivered one week later. Explain that 2,000 lamps cannot be ready for launch. | Project Manager | As soon as possible |
+| Arrange a call with Helena to discuss her concerns and explain the current project situation. | Project Manager | Within the next few days |
+| Confirm the exact number of glass globes needed for the first delivery so Aiko can secure the transport booking. | Project Manager | Within 6 days of email 11 |
+| Book the transport for the glass globes once the final quantity is confirmed. | Aiko Nguyen | Within 6 days of email 11 |
+| Update the AUBE packaging with the client's new logo and follow the new brand guidelines. | Sofia Reyes | Before printing; exact deadline needs to be confirmed |
+| Confirm the packaging deadline and approval process, then give Sofia the information she needs to update the packaging files. | Project Manager | As soon as possible |
+| Prepare a short project update for Marek, including the current progress, possible problems and suggested next steps. | Project Manager | Before the management meeting in 3 days at 9:00 am |
